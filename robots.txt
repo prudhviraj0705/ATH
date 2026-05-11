@@ -1,0 +1,58 @@
+# ============================================
+# robots.txt – Ayyappa Tent House
+# https://ayyappatent.in
+# ============================================
+
+# Allow all search engine crawlers
+User-agent: *
+Allow: /
+
+# Explicitly allow important pages
+Allow: /index.html
+Allow: /gallery.html
+Allow: /gallery-wedding.html
+Allow: /gallery-led.html
+Allow: /gallery-tent.html
+Allow: /gallery-floral.html
+Allow: /gallery-stage.html
+Allow: /gallery-birthday.html
+Allow: /gallery-engagement.html
+Allow: /gallery-corporate.html
+Allow: /gallery-ac.html
+Allow: /gallery-hall.html
+Allow: /sitemap.xml
+
+# Block unnecessary files
+Disallow: /components.js
+Disallow: /styles.css
+Disallow: /*.txt$
+
+# Sitemap location
+Sitemap: https://ayyappatent.in/sitemap.xml
+
+# Crawl delay (be nice to servers)
+Crawl-delay: 1
+
+# ============================================
+# Special rules for specific bots
+# ============================================
+
+# Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Block bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
